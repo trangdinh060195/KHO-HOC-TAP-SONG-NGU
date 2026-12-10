@@ -6,8 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/grade3/',
-    build: { outDir: path.resolve(__dirname, '../dist/grade3'), emptyOutDir: true },
+    base: '/grade2/',
+    build: { outDir: path.resolve(__dirname, '../dist/grade2'), emptyOutDir: true },
     plugins: [
       react(),
       tailwindcss(),
@@ -21,7 +21,7 @@ export default defineConfig(() => {
           if (error) {
             return;
           }
-          const distDir = path.resolve(__dirname, '../dist/grade3');
+          const distDir = path.resolve(__dirname, '../dist/grade2');
           const srcAssets = path.resolve(__dirname, 'src/assets');
           const distAssets = path.resolve(__dirname, '../dist/src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
