@@ -1,0 +1,6 @@
+{
+  "name": "Math & Vietnamese Adventure 3 – Cô Tán Thị Diệp",
+  "description": "Website giáo dục song ngữ Anh – Việt lớp 3 tích hợp Toán và Tiếng Việt (Kết nối tri thức với cuộc sống – Tập 1). Giáo viên phụ trách: Tán Thị Diệp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,657 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Student learning profile, progress stats, and achievement tracking (private to owner).",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "stars": {
+          "type": "number"
+        },
+        "correctAnswers": {
+          "type": "number"
+        },
+        "totalAnswered": {
+          "type": "number"
+        },
+        "gamesPlayed": {
+          "type": "number"
+        },
+        "completedMathLessons": {
+          "type": "array",
+          "description": "List of completed Grade 2 Math lesson IDs (max 50)."
+        },
+        "completedViLessons": {
+          "type": "array",
+          "description": "List of completed Grade 2 Vietnamese lesson IDs (max 50)."
+        },
+        "learnedVocabIds": {
+          "type": "array",
+          "description": "List of learned English vocabulary IDs (max 200)."
+        },
+        "dailyCompletedDates": {
+          "type": "array",
+          "description": "ISO date strings of completed daily challenges (max 366)."
+        },
+        "weakTopics": {
+          "type": "array",
+          "description": "Topics needing extra practice (max 30)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "stars",
+        "correctAnswers",
+        "totalAnswered",
+        "gamesPlayed",
+        "completedMathLessons",
+        "completedViLessons",
+        "learnedVocabIds",
+        "dailyCompletedDates",
+        "weakTopics",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ReadingLog": {
+      "title": "ReadingLog",
+      "description": "Student extensive reading reflection entry under a user's profile.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "bookTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "favoriteDetail": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "lessonId": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "userId",
+        "bookTitle",
+        "favoriteDetail",
+        "lessonId",
+        "createdAt"
+      ]
+    },
+    "ParentConfirmation": {
+      "title": "ParentConfirmation",
+      "description": "Parent verification record confirming a student learning task at home.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "taskTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "parentNote": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "confirmedDate": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "userId",
+        "taskTitle",
+        "parentNote",
+        "confirmedDate",
+        "createdAt"
+      ]
+    },
+    "TeacherLesson": {
+      "title": "TeacherLesson",
+      "description": "Custom bilingual Grade 2 exercise or lesson created in Teacher Corner.",
+      "type": "object",
+      "properties": {
+        "authorId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "subject": {
+          "type": "string",
+          "enum": ["math", "vietnamese"]
+        },
+        "topicName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "titleVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "titleEn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "difficulty": {
+          "type": "string",
+          "enum": ["basic", "standard", "challenge"]
+        },
+        "questionVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 320
+        },
+        "questionEn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 320
+        },
+        "options": {
+          "type": "array",
+          "description": "2 to 4 answer options"
+        },
+        "correctIndex": {
+          "type": "number"
+        },
+        "explanationVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 320
+        },
+        "explanationEn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 320
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "authorId",
+        "subject",
+        "topicName",
+        "titleVi",
+        "titleEn",
+        "difficulty",
+        "questionVi",
+        "questionEn",
+        "options",
+        "correctIndex",
+        "explanationVi",
+        "explanationEn",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "TeacherAssignment": {
+      "title": "TeacherAssignment",
+      "description": "Task or weekly challenge assigned by a teacher to a class or student.",
+      "type": "object",
+      "properties": {
+        "authorId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "titleVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "titleEn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "subject": {
+          "type": "string",
+          "enum": ["math", "vietnamese", "bilingual"]
+        },
+        "targetGroup": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "difficulty": {
+          "type": "string",
+          "enum": ["basic", "standard", "challenge"]
+        },
+        "dueDate": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 32
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "completed"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "authorId",
+        "titleVi",
+        "titleEn",
+        "subject",
+        "targetGroup",
+        "difficulty",
+        "dueDate",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ExamAttempt": {
+      "title": "ExamAttempt",
+      "description": "Completed exam or topic test attempt with 10-point score and review metadata.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "examId": {
+          "type": "string",
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "examTitleVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "examTitleEn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "subject": {
+          "type": "string",
+          "enum": ["math", "reading", "writing", "combined"]
+        },
+        "category": {
+          "type": "string",
+          "enum": ["topic", "midterm", "final", "mock", "combined"]
+        },
+        "score10": {
+          "type": "number"
+        },
+        "correctCount": {
+          "type": "number"
+        },
+        "totalCount": {
+          "type": "number"
+        },
+        "durationSec": {
+          "type": "number"
+        },
+        "ratingVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "userId",
+        "examId",
+        "examTitleVi",
+        "examTitleEn",
+        "subject",
+        "category",
+        "score10",
+        "correctCount",
+        "totalCount",
+        "durationSec",
+        "ratingVi",
+        "createdAt"
+      ]
+    },
+    "AnalyticsEvent": {
+      "title": "AnalyticsEvent",
+      "description": "Anonymized website interaction and learning telemetry event readable only by admin teachers.",
+      "type": "object",
+      "properties": {
+        "eventName": {
+          "type": "string",
+          "enum": [
+            "page_view",
+            "session_start",
+            "login",
+            "lesson_view",
+            "exercise_start",
+            "exercise_complete",
+            "exam_start",
+            "exam_submit",
+            "game_start",
+            "game_complete",
+            "vocabulary_listen",
+            "audio_play",
+            "parent_activity",
+            "task_complete"
+          ]
+        },
+        "visitorId": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "sessionId": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerUid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "role": {
+          "type": "string",
+          "enum": ["student", "parent", "teacher", "guest"]
+        },
+        "section": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "subject": {
+          "type": "string",
+          "enum": ["math", "vietnamese", "english", "exam", "games", "general"]
+        },
+        "targetId": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "targetLabel": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "deviceType": {
+          "type": "string",
+          "enum": ["desktop", "mobile", "tablet"]
+        },
+        "browser": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "screenBucket": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "durationSec": {
+          "type": "number"
+        },
+        "isCorrect": {
+          "type": "boolean"
+        },
+        "isRetry": {
+          "type": "boolean"
+        },
+        "score10": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "eventName",
+        "visitorId",
+        "sessionId",
+        "ownerUid",
+        "role",
+        "section",
+        "subject",
+        "targetId",
+        "targetLabel",
+        "deviceType",
+        "browser",
+        "screenBucket",
+        "durationSec",
+        "isCorrect",
+        "isRetry",
+        "score10",
+        "createdAt"
+      ]
+    },
+    "AnalyticsPresence": {
+      "title": "AnalyticsPresence",
+      "description": "Anonymized live session heartbeat for real-time admin activity view (readable only by admins).",
+      "type": "object",
+      "properties": {
+        "sessionId": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "visitorId": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerUid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "role": {
+          "type": "string",
+          "enum": ["student", "parent", "teacher", "guest"]
+        },
+        "section": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "activityLabel": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "deviceType": {
+          "type": "string",
+          "enum": ["desktop", "mobile", "tablet"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "sessionId",
+        "visitorId",
+        "ownerUid",
+        "role",
+        "section",
+        "activityLabel",
+        "deviceType",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "TeacherProfile": {
+      "title": "TeacherProfile",
+      "description": "Public teacher introduction, avatar, and Grade 2 classroom identity managed by the admin teacher.",
+      "type": "object",
+      "properties": {
+        "fullName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "roleTitleVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "roleTitleEn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "taglineVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "taglineEn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "bioVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "bioEn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "classroomName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "schoolName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "academicYear": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "classNoticeVi": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "avatarUrl": {
+          "type": "string",
+          "maxLength": 60000
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "fullName",
+        "roleTitleVi",
+        "roleTitleEn",
+        "taglineVi",
+        "taglineEn",
+        "bioVi",
+        "bioEn",
+        "classroomName",
+        "schoolName",
+        "academicYear",
+        "classNoticeVi",
+        "avatarUrl",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private student progress and achievements document per authenticated user."
+    },
+    "/users/{userId}/readingLogs/{logId}": {
+      "schema": { "$ref": "#/entities/ReadingLog" },
+      "description": "Extensive reading journal entries owned by the user."
+    },
+    "/users/{userId}/parentConfirmations/{confirmId}": {
+      "schema": { "$ref": "#/entities/ParentConfirmation" },
+      "description": "Parent home-study task confirmations owned by the user."
+    },
+    "/users/{userId}/examAttempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/ExamAttempt" },
+      "description": "Student exam history and test scores owned by the user."
+    },
+    "/teacherLessons/{lessonId}": {
+      "schema": { "$ref": "#/entities/TeacherLesson" },
+      "description": "Custom bilingual lessons and questions authored by a teacher."
+    },
+    "/teacherAssignments/{assignmentId}": {
+      "schema": { "$ref": "#/entities/TeacherAssignment" },
+      "description": "Homework and weekly challenge tasks assigned by a teacher."
+    },
+    "/analyticsEvents/{eventId}": {
+      "schema": { "$ref": "#/entities/AnalyticsEvent" },
+      "description": "Anonymized website activity events readable only by admin teachers."
+    },
+    "/analyticsPresence/{sessionId}": {
+      "schema": { "$ref": "#/entities/AnalyticsPresence" },
+      "description": "Anonymized real-time active session heartbeats readable only by admin teachers."
+    },
+    "/siteSettings/{settingId}": {
+      "schema": { "$ref": "#/entities/TeacherProfile" },
+      "description": "Public website teacher identity and classroom settings editable only by admin teachers."
+    }
+  }
+}
