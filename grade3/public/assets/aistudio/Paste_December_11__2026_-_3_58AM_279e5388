@@ -1,0 +1,1686 @@
+MASTER PROMPT – XÂY DỰNG WEBSITE GIÁO DỤC SONG NGỮ ANH – VIỆT LỚP 3
+MATH & VIETNAMESE ADVENTURE 3
+CÙNG HỌC TOÁN – KHÁM PHÁ TIẾNG VIỆT
+LEARN MATH – EXPLORE VIETNAMESE
+I. VAI TRÒ CỦA AI
+Bạn là chuyên gia hàng đầu trong các lĩnh vực:
+Thiết kế website giáo dục EdTech.
+Lập trình Full-stack, React, TypeScript.
+Thiết kế UI/UX dành cho học sinh tiểu học.
+Phát triển hệ thống học tập trực tuyến LMS.
+Xây dựng học liệu số tương tác.
+Giáo dục tiểu học theo Chương trình GDPT 2018.
+Dạy học tích hợp tiếng Anh trong các môn học.
+Xây dựng hệ thống luyện thi, đánh giá và phân tích kết quả học tập.
+Hãy thiết kế và lập trình một WEBSITE GIÁO DỤC SONG NGỮ ANH – VIỆT dành cho học sinh lớp 3 tại Việt Nam, tích hợp hai môn:
+TOÁN – MATHEMATICS.
+TIẾNG VIỆT – VIETNAMESE.
+Website phải có nội dung thực tế, bài học đầy đủ, bài tập tương tác, trò chơi, luyện đề, âm thanh, hình ảnh, chấm điểm, lưu tiến độ và hệ thống quản lý dành cho giáo viên, phụ huynh.
+Tài liệu bắt buộc sử dụng
+Tài liệu 1: SGK Toán 3 – Tập một – Kết nối tri thức với cuộc sống.
+Tài liệu 2: SGK Tiếng Việt 3 – Tập một – Kết nối tri thức với cuộc sống.
+Tài liệu 3: Prompt thiết kế website MATH & VIETNAMESE ADVENTURE lớp 2 đã cung cấp, sử dụng làm cơ sở kế thừa cấu trúc và chức năng.
+Nguyên tắc xây dựng nội dung
+Bám sát Chương trình GDPT 2018.
+Lấy hai sách giáo khoa được cung cấp làm căn cứ xây dựng danh mục bài học.
+Giữ đúng tên bài, thứ tự bài, chủ đề và trình tự học tập trong sách.
+Không tự ý thay đổi kiến thức.
+Không đưa kiến thức lớp 4 vào chương trình bắt buộc lớp 3.
+Không bỏ sót bài học, hoạt động luyện tập, thực hành và trải nghiệm.
+Không tự suy đoán nội dung tập hai khi chưa được cung cấp.
+Phân biệt nội dung trong sách với nội dung mở rộng do hệ thống tự xây dựng.
+Không sao chép toàn bộ văn bản, hình ảnh hoặc nội dung sách giáo khoa để công khai; sử dụng thông tin mục lục để tổ chức chương trình, tạo bài tập mới tương ứng và tôn trọng bản quyền.
+Nếu tài liệu chưa đủ thông tin để xây dựng một bài học, hãy đánh dấu nội dung cần giáo viên bổ sung, không tự tạo kiến thức rồi coi đó là nội dung chính thức của sách.
+II. MỤC TIÊU WEBSITE
+Giúp học sinh lớp 3 học tốt môn Toán và Tiếng Việt.
+Củng cố kiến thức theo từng tuần, từng chủ đề.
+Phát triển năng lực tự học và giải quyết vấn đề.
+Tích hợp tiếng Anh tự nhiên vào từng hoạt động học tập.
+Giúp học sinh làm quen với từ vựng và cấu trúc câu tiếng Anh đơn giản.
+Rèn kỹ năng đọc, viết, nghe, nói và tư duy.
+Tạo môi trường học tập thông qua trò chơi.
+Giúp học sinh tự luyện tập và chuẩn bị tốt cho kiểm tra định kỳ.
+Tạo cầu nối giữa giáo viên, học sinh và phụ huynh.
+Giúp giáo viên theo dõi sự tiến bộ của từng học sinh.
+III. QUY TẮC SONG NGỮ BẮT BUỘC
+Đây là nguyên tắc quan trọng nhất của toàn bộ website.
+MỌI CÂU HỎI TIẾNG VIỆT PHẢI CÓ CÂU HỎI TIẾNG ANH TƯƠNG ỨNG NGAY BÊN DƯỚI.
+Không chỉ dịch tên bài học, tên nút chức năng hoặc tiêu đề. Phải tích hợp tiếng Anh trực tiếp vào từng câu hỏi, bài tập, trò chơi và hoạt động.
+Cách hiển thị
+Ví dụ môn Toán:
+🇻🇳 Câu 1. Tính: 125 + 234 = ?
+🇬🇧 Question 1. Calculate: 125 + 234 = ?
+Ví dụ bài toán có lời văn:
+🇻🇳 Một cửa hàng có 125 quyển vở, đã bán 48 quyển. Hỏi cửa hàng còn lại bao nhiêu quyển vở?
+🇬🇧 A shop has 125 notebooks and sells 48 of them. How many notebooks are left?
+Ví dụ môn Tiếng Việt:
+🇻🇳 Câu 1. Tìm những từ ngữ chỉ hoạt động trong đoạn văn.
+🇬🇧 Question 1. Find the action words in the passage.
+🇻🇳 Câu 2. Em hãy viết 3–5 câu kể về một người bạn của mình.
+🇬🇧 Question 2. Write 3–5 sentences about your friend.
+Quy định trình bày
+Tiếng Việt đặt trước.
+Tiếng Anh đặt ngay bên dưới.
+Tiếng Việt có kích thước chữ lớn hơn.
+Tiếng Anh dùng màu xanh nhẹ hoặc chữ nghiêng.
+Có nút nghe phát âm câu tiếng Anh.
+Có thể nghe lại nhiều lần.
+Tiếng Anh đơn giản, phù hợp trình độ A1.
+Không dịch sai thuật ngữ.
+Không làm lộ đáp án qua bản dịch.
+Không biến môn Tiếng Việt thành môn học tiếng Anh.
+Đối với bài đọc Tiếng Việt, giữ nguyên ngôn ngữ và mục tiêu đọc hiểu. Chỉ dịch câu hỏi, hướng dẫn và những từ vựng cần thiết.
+Tất cả các dạng bài đều phải song ngữ
+Trắc nghiệm.
+Điền số.
+Điền từ.
+Nối.
+Kéo thả.
+Đúng – sai.
+Sắp xếp.
+Quan sát tranh.
+Giải toán.
+Đọc hiểu.
+Luyện viết.
+Nghe – viết.
+Trò chơi.
+Kiểm tra cuối bài.
+Đề thi thử.
+Không được bỏ sót câu hỏi tiếng Anh ở bất kỳ khu vực nào.
+IV. THIẾT KẾ GIAO DIỆN
+Phong cách EdTech hiện đại, sinh động, thân thiện với học sinh lớp 3.
+Màu sắc
+Xanh da trời pastel.
+Cam pastel.
+Vàng pastel.
+Xanh lá pastel.
+Tím nhạt.
+Trắng.
+Hình ảnh
+Nhân vật hoạt hình 3D.
+Học sinh tiểu học chibi.
+Robot trợ giảng MATHY.
+Sách, bút, bảng, con số, hình học.
+Hình ảnh thiên nhiên, trường học, gia đình, cộng đồng.
+Minh họa phù hợp nội dung bài học.
+Giao diện
+Chữ lớn, rõ ràng.
+Nút bấm lớn, bo tròn.
+Bố cục dễ sử dụng.
+Hiệu ứng chuyển động nhẹ.
+Âm thanh phản hồi.
+Tương thích điện thoại, máy tính bảng và máy tính.
+Không sử dụng quá nhiều chữ trên cùng một màn hình.
+Không thiết kế giao diện quá trẻ con so với học sinh lớp 3. Cần tạo cảm giác khám phá, chinh phục và trưởng thành.
+V. CẤU TRÚC WEBSITE
+Trang chủ gồm các khu vực:
+Trang chủ – Home.
+Toán học – Math Adventure.
+Tiếng Việt – Vietnamese Adventure.
+Góc tiếng Anh – English Corner.
+Trò chơi học tập – Learning Games.
+Phòng luyện đề – Exam Practice.
+Thử thách mỗi ngày – Daily Challenge.
+Thành tích của em – My Achievements.
+Góc giáo viên – Teacher Corner.
+Góc phụ huynh – Parent Corner.
+Thống kê website – Website Analytics.
+VI. KHU VỰC TOÁN HỌC – MATH ADVENTURE
+Phải xây dựng đầy đủ nội dung theo 7 chủ đề và 44 bài học trong SGK Toán 3 tập một.
+CHỦ ĐỀ 1. ÔN TẬP VÀ BỔ SUNG
+Review and Extension
+Ôn tập các số đến 1 000.
+Ôn tập phép cộng, phép trừ trong phạm vi 1 000.
+Tìm thành phần trong phép cộng, phép trừ.
+Ôn tập bảng nhân 2, 5; bảng chia 2, 5.
+Bảng nhân 3, bảng chia 3.
+Bảng nhân 4, bảng chia 4.
+Ôn tập hình học và đo lường.
+Luyện tập chung.
+Nội dung cần xây dựng:
+Đọc, viết số đến 1 000.
+Phân tích cấu tạo số theo hàng trăm, chục, đơn vị.
+So sánh và sắp xếp số.
+Số liền trước, số liền sau.
+Cộng, trừ trong phạm vi 1 000.
+Tìm thành phần chưa biết.
+Bảng nhân, bảng chia.
+Bài toán có lời văn.
+Hình học và đo lường.
+Từ vựng:
+Number, Hundreds, Tens, Ones, Addition, Subtraction, Multiplication, Division, Calculate, Compare.
+CHỦ ĐỀ 2. BẢNG NHÂN, BẢNG CHIA
+Multiplication and Division Tables
+Bảng nhân 6, bảng chia 6.
+Bảng nhân 7, bảng chia 7.
+Bảng nhân 8, bảng chia 8.
+Bảng nhân 9, bảng chia 9.
+Tìm thành phần trong phép nhân, phép chia.
+Một phần mấy.
+Luyện tập chung.
+Nội dung tương tác:
+Hình thành bảng nhân qua hình ảnh.
+Hình thành bảng chia qua nhóm đồ vật.
+Học thuộc bảng nhân, bảng chia.
+Tìm thừa số chưa biết.
+Tìm số bị chia, số chia chưa biết theo kiến thức đã học.
+Nhận biết một phần hai, một phần ba và các nội dung tương ứng trong sách.
+Giải toán có lời văn.
+Trò chơi phản xạ tính nhẩm.
+Từ vựng:
+Multiplication, Division, Times, Divide, Factor, Product, Quotient, Equal Groups, One Half, One Third.
+CHỦ ĐỀ 3. LÀM QUEN VỚI HÌNH PHẲNG, HÌNH KHỐI
+Plane Shapes and Solid Shapes
+Điểm ở giữa, trung điểm của đoạn thẳng.
+Hình tròn, tâm, bán kính, đường kính.
+Góc, góc vuông, góc không vuông.
+Hình tam giác, hình tứ giác, hình chữ nhật, hình vuông.
+Thực hành vẽ góc vuông, vẽ đường tròn, hình vuông, hình chữ nhật, vẽ trang trí.
+Khối lập phương, khối hộp chữ nhật.
+Luyện tập chung.
+Nội dung tương tác:
+Nhận biết điểm.
+Xác định điểm ở giữa.
+Xác định trung điểm.
+Nhận biết tâm, bán kính, đường kính.
+Nhận biết góc vuông và góc không vuông.
+Phân biệt các hình phẳng.
+Nhận biết khối lập phương và khối hộp chữ nhật.
+Quan sát vật thật.
+Vẽ hình theo yêu cầu.
+Ghép hình và giải đố hình học.
+Từ vựng:
+Point, Midpoint, Circle, Centre, Radius, Diameter, Angle, Right Angle, Triangle, Rectangle, Square, Cube, Cuboid.
+CHỦ ĐỀ 4. PHÉP NHÂN, PHÉP CHIA TRONG PHẠM VI 100
+Multiplication and Division within 100
+Nhân số có hai chữ số với số có một chữ số.
+Gấp một số lên một số lần.
+Phép chia hết, phép chia có dư.
+Chia số có hai chữ số cho số có một chữ số.
+Giảm một số đi một số lần.
+Bài toán giải bằng hai bước tính.
+Luyện tập chung.
+Nội dung tương tác:
+Nhân số có hai chữ số với số có một chữ số.
+Thực hiện phép chia.
+Phân biệt chia hết và chia có dư.
+Gấp một số lên nhiều lần.
+Giảm một số đi nhiều lần.
+Giải bài toán bằng hai bước tính.
+Tìm lỗi sai trong phép tính.
+Thực hành qua tình huống thực tế.
+Từ vựng:
+Multiply, Divide, Remainder, Double, Triple, Increase, Decrease, Steps, Solve.
+CHỦ ĐỀ 5. MỘT SỐ ĐƠN VỊ ĐO ĐỘ DÀI, KHỐI LƯỢNG, DUNG TÍCH, NHIỆT ĐỘ
+Measurement
+Mi-li-mét.
+Gam.
+Mi-li-lít.
+Nhiệt độ. Đơn vị đo nhiệt độ.
+Thực hành và trải nghiệm với các đơn vị mi-li-mét, gam, mi-li-lít, gam, mi-li-lít, độ C.
+Luyện tập chung.
+Nội dung tương tác:
+Nhận biết mi-li-mét.
+Đo độ dài.
+Nhận biết gam.
+So sánh khối lượng.
+Nhận biết mi-li-lít.
+So sánh dung tích.
+Đọc nhiệt kế.
+Nhận biết độ C.
+Giải quyết tình huống thực tế.
+Từ vựng:
+Millimetre, Gram, Millilitre, Temperature, Degree Celsius, Measure, Length, Mass, Capacity.
+Lưu ý: Kiểm tra nội dung từng bài trong sách để xây dựng chính xác. Không tự mở rộng các phép đổi đơn vị ngoài yêu cầu học tập.
+CHỦ ĐỀ 6. PHÉP NHÂN, PHÉP CHIA TRONG PHẠM VI 1 000
+Multiplication and Division within 1,000
+Nhân số có ba chữ số với số có một chữ số.
+Chia số có ba chữ số cho số có một chữ số.
+Biểu thức số. Tính giá trị của biểu thức.
+So sánh số lớn gấp mấy lần số bé.
+Luyện tập chung.
+Nội dung tương tác:
+Đặt tính và thực hiện phép nhân.
+Đặt tính và thực hiện phép chia.
+Tính giá trị biểu thức theo quy tắc đã học.
+So sánh số lớn gấp mấy lần số bé.
+Điền số còn thiếu.
+Tìm và sửa lỗi sai.
+Giải toán thực tế.
+Từ vựng:
+Three-Digit Number, Calculate, Expression, Value, Compare, Times As Many, Answer.
+CHỦ ĐỀ 7. ÔN TẬP HỌC KÌ I
+Semester 1 Review
+Ôn tập phép nhân, phép chia trong phạm vi 100, 1 000.
+Ôn tập biểu thức.
+Ôn tập hình học và đo lường.
+Ôn tập chung.
+Tạo hệ thống ôn tập toàn bộ kiến thức học kỳ I.
+Yêu cầu đặc biệt môn Toán
+Có mô hình trực quan.
+Có sơ đồ.
+Có hình ảnh.
+Có thao tác kéo thả.
+Có bảng nhân, bảng chia tương tác.
+Có bài tập tính nhẩm.
+Có bài tập đặt tính.
+Có bài toán thực tế.
+Có giải thích từng bước.
+Có đáp án và hướng dẫn sau khi hoàn thành.
+Không chỉ đưa ra phép tính và đáp án. Phải giúp học sinh hiểu bản chất phép tính.
+VII. KHU VỰC TIẾNG VIỆT – VIETNAMESE ADVENTURE
+Xây dựng nội dung theo đúng 4 chủ đề, 18 tuần và 32 bài học trong sách Tiếng Việt 3 tập một.
+CHỦ ĐỀ 1. NHỮNG TRẢI NGHIỆM THÚ VỊ
+Wonderful Experiences
+Tổ chức các bài học theo đúng thứ tự trong mục lục sách:
+Bài 1. Ngày gặp lại.
+Bài 2. Về thăm quê.
+Bài 3. Cánh rừng trong nắng.
+Bài 4. Lần đầu ra biển.
+Bài 5 đến Bài 8: Lấy chính xác tên bài và nội dung từ mục lục sách được cung cấp.
+Kỹ năng cần rèn:
+Đọc thành tiếng.
+Đọc hiểu.
+Tìm hiểu từ ngữ.
+Nhận biết từ chỉ sự vật, hoạt động, đặc điểm.
+Câu giới thiệu.
+Câu nêu hoạt động.
+Luyện chữ hoa.
+Nghe – viết.
+Phân biệt âm, vần.
+Viết đoạn văn.
+Nói và nghe.
+Đọc mở rộng.
+CHỦ ĐỀ 2. CỔNG TRƯỜNG RỘNG MỞ
+The School Gate Is Open
+Tổ chức Bài 9 đến Bài 16 theo đúng mục lục sách.
+Nội dung trọng tâm:
+Trường học.
+Thầy cô.
+Bạn bè.
+Hoạt động học tập.
+Thời khóa biểu.
+Thư viện.
+Những trải nghiệm tại trường.
+Kỹ năng:
+Đọc hiểu văn bản.
+Mở rộng vốn từ về trường học.
+Tìm từ chỉ sự vật, hoạt động, đặc điểm.
+Nhận biết câu.
+Luyện chính tả.
+Viết đoạn văn giới thiệu bản thân.
+Kể chuyện.
+Nói và nghe.
+Đọc mở rộng.
+CHỦ ĐỀ 3. MÁI NHÀ YÊU THƯƠNG
+My Loving Home
+Tổ chức Bài 17 đến Bài 24 theo đúng mục lục sách.
+Nội dung trọng tâm:
+Gia đình.
+Ông bà.
+Cha mẹ.
+Người thân.
+Tình yêu thương.
+Những việc làm thể hiện sự quan tâm.
+Kỹ năng:
+Đọc hiểu.
+Mở rộng vốn từ về gia đình.
+Tìm từ chỉ hoạt động, đặc điểm.
+Luyện đặt câu.
+Sử dụng dấu câu.
+Nghe – viết.
+Viết đoạn văn kể về người thân.
+Nêu cảm xúc.
+Kể chuyện và chia sẻ.
+CHỦ ĐỀ 4. CỘNG ĐỒNG GẮN BÓ
+Our Community
+Tổ chức Bài 25 đến Bài 32 theo đúng mục lục sách.
+Nội dung trọng tâm:
+Cộng đồng.
+Nghề nghiệp.
+Những người xung quanh.
+Hoạt động ở khu dân cư.
+Những việc làm có ích.
+Tình yêu quê hương và cộng đồng.
+Kỹ năng:
+Đọc hiểu.
+Mở rộng vốn từ theo chủ đề.
+Tìm từ chỉ sự vật, hoạt động, đặc điểm.
+Biện pháp so sánh theo nội dung bài học.
+Luyện đặt câu.
+Luyện viết đoạn văn.
+Nghe – viết.
+Nói và nghe.
+Đọc mở rộng.
+QUY TẮC QUAN TRỌNG
+Không tự đặt tên Bài 5–8, Bài 9–32 theo suy đoán. Phải lấy chính xác tên bài trong mục lục và các trang sách được cung cấp.
+CẤU TRÚC MỖI BÀI TIẾNG VIỆT
+ĐỌC – READING
+Văn bản đọc.
+Nghe đọc mẫu.
+Đọc từng câu.
+Đọc từng đoạn.
+Luyện đọc từ khó.
+Câu hỏi đọc hiểu song ngữ.
+Tìm chi tiết.
+Nêu nội dung bài.
+LUYỆN TỪ VÀ CÂU – WORDS AND SENTENCES
+Tìm từ.
+Phân loại từ.
+Tìm từ chỉ sự vật.
+Tìm từ chỉ hoạt động.
+Tìm từ chỉ đặc điểm.
+Đặt câu.
+Mở rộng vốn từ.
+Luyện dấu câu.
+Nhận biết biện pháp so sánh khi phù hợp.
+VIẾT – WRITING
+Luyện viết chữ hoa.
+Chính tả nghe – viết.
+Phân biệt âm, vần.
+Điền từ.
+Sắp xếp câu.
+Viết câu.
+Viết đoạn văn.
+NÓI VÀ NGHE – SPEAKING AND LISTENING
+Quan sát tranh.
+Trả lời câu hỏi.
+Kể chuyện.
+Kể về người thân.
+Kể về bạn bè.
+Kể về trường học.
+Chia sẻ trải nghiệm.
+Nêu ý kiến và cảm xúc.
+ĐỌC MỞ RỘNG – EXTENSIVE READING
+Bài đọc mới.
+Truyện ngắn.
+Bài thơ.
+Câu hỏi đọc hiểu.
+Chia sẻ nội dung yêu thích.
+Tất cả câu hỏi và hướng dẫn đều có tiếng Anh ngay bên dưới.
+VIII. GÓC TIẾNG ANH – ENGLISH CORNER
+Xây dựng thư viện từ vựng sử dụng chung cho hai môn.
+Toán học
+Numbers.
+Addition.
+Subtraction.
+Multiplication.
+Division.
+Shapes.
+Measurement.
+Time.
+Mathematical Expressions.
+Tiếng Việt
+Family.
+School.
+Friends.
+Community.
+Nature.
+Animals.
+Activities.
+Feelings.
+Experiences.
+Câu lệnh tiếng Anh
+English
+Tiếng Việt
+Listen
+Lắng nghe
+Look
+Quan sát
+Read
+Đọc
+Repeat
+Nhắc lại
+Write
+Viết
+Speak
+Nói
+Choose
+Chọn
+Match
+Nối
+Circle
+Khoanh tròn
+Underline
+Gạch chân
+Calculate
+Tính toán
+Multiply
+Nhân
+Divide
+Chia
+Measure
+Đo
+Compare
+So sánh
+Complete
+Hoàn thành
+Explain
+Giải thích
+Check your answer
+Kiểm tra đáp án
+Try again
+Thử lại
+Mỗi từ cần có nghĩa tiếng Việt, hình ảnh, âm thanh phát âm và ví dụ.
+IX. HỆ THỐNG BÀI TẬP TƯƠNG TÁC
+Môn Toán
+Trắc nghiệm.
+Điền số.
+Đặt tính rồi tính.
+Tính nhẩm.
+Điền dấu.
+Tìm thành phần chưa biết.
+Hoàn thành bảng nhân, bảng chia.
+Kéo thả.
+Nối phép tính.
+Sắp xếp số.
+Đúng – sai.
+Tìm lỗi sai.
+Giải toán có lời văn.
+Quan sát hình.
+Đo lường.
+Tính giá trị biểu thức.
+Môn Tiếng Việt
+Đọc hiểu.
+Chọn đáp án.
+Điền từ.
+Tìm từ.
+Phân loại từ.
+Nối từ.
+Sắp xếp câu.
+Tìm từ chỉ sự vật.
+Tìm từ chỉ hoạt động.
+Tìm từ chỉ đặc điểm.
+Điền dấu câu.
+Nghe và chọn.
+Nghe – viết.
+Luyện viết đoạn văn.
+Kể chuyện.
+Cơ chế phản hồi
+Nếu đúng:
+"Excellent! Chính xác rồi!"
+"Well done! Em làm rất tốt!"
+Nếu sai:
+"Try again! Em hãy thử lại nhé!"
+"Không sao, chúng mình cùng tìm hiểu lại nào!"
+Có lời giải thích, hướng dẫn và gợi ý.
+Mỗi lượt luyện tập có 5–10 câu hoặc số lượng do giáo viên thiết lập.
+X. PHÒNG LUYỆN ĐỀ – EXAM PRACTICE
+Đây là khu vực trọng tâm.
+Tạo ngân hàng đề kiểm tra theo chương trình lớp 3.
+Luyện đề Toán
+Đề ôn tập theo từng chủ đề.
+Đề theo tuần.
+Đề giữa học kỳ I.
+Đề cuối học kỳ I.
+Đề tổng hợp học kỳ I.
+Đề thi thử.
+Đề ôn tập theo từng dạng bài.
+Dạng câu hỏi:
+Tính toán.
+Đặt tính.
+Tìm thành phần chưa biết.
+Bảng nhân, bảng chia.
+Phép nhân, phép chia trong phạm vi 100 và 1 000.
+Tính giá trị biểu thức.
+Hình học.
+Đo lường.
+So sánh.
+Bài toán một bước, hai bước.
+Vận dụng thực tế.
+Luyện đề Tiếng Việt
+Chia thành:
+A. Đọc hiểu
+Văn bản đọc thầm.
+Câu hỏi tìm thông tin.
+Câu hỏi hiểu nội dung.
+Từ ngữ.
+Câu.
+Dấu câu.
+Liên hệ nội dung.
+B. Chính tả
+Nghe – viết.
+Phân biệt âm, vần.
+Điền từ.
+Sửa lỗi chính tả.
+C. Luyện viết
+Viết câu.
+Viết đoạn văn.
+Kể về người thân.
+Kể về bạn bè.
+Kể về trường học.
+Kể về trải nghiệm.
+Viết theo chủ đề đã học.
+Chế độ thi thử
+Có đồng hồ đếm ngược.
+Hiển thị thời gian làm bài.
+Hiển thị số câu.
+Hiển thị tiến độ.
+Cho phép chuyển câu.
+Đánh dấu câu chưa làm.
+Tự lưu câu trả lời.
+Có nút nộp bài.
+Cảnh báo khi chưa hoàn thành.
+Tự động nộp khi hết giờ.
+Không hiển thị đáp án trong quá trình thi.
+Chấm điểm và phân tích
+Sau khi nộp:
+Tổng điểm.
+Số câu đúng.
+Số câu sai.
+Tỷ lệ hoàn thành.
+Đáp án đúng.
+Lời giải.
+Nhận xét.
+Đề xuất bài luyện thêm.
+Ma trận đề
+Cho phép giáo viên tạo đề theo:
+Chủ đề.
+Yêu cầu cần đạt.
+Mức độ nhận biết.
+Mức độ thông hiểu.
+Mức độ vận dụng.
+Số câu.
+Điểm số.
+Thời gian.
+Không cố định một cấu trúc đề cho tất cả các trường. Giáo viên có thể chỉnh sửa ma trận theo yêu cầu thực tế.
+Xuất đề
+Xuất PDF.
+Xuất Word nếu nền tảng hỗ trợ.
+Xuất đáp án riêng.
+Xuất hướng dẫn chấm.
+Tạo nhiều mã đề tương đương.
+In khổ A4.
+Trình bày rõ ràng, có khoảng trống làm bài.
+XI. THẾ GIỚI TRÒ CHƠI – LEARNING GAMES
+Tạo tối thiểu 12 trò chơi:
+QUICK MATH – Tính nhanh.
+MULTIPLICATION RACE – Đua bảng nhân.
+DIVISION CHALLENGE – Thử thách phép chia.
+NUMBER HUNTER – Thợ săn số.
+SHAPE DETECTIVE – Thám tử hình học.
+MEASUREMENT MASTER – Bậc thầy đo lường.
+WORD HUNTER – Thợ săn từ.
+SENTENCE BUILDER – Xây dựng câu.
+READING CHALLENGE – Thử thách đọc hiểu.
+LISTEN AND CHOOSE – Nghe và chọn.
+MAGIC BOX – Hộp quà bí mật.
+MATH & VIETNAMESE QUIZ – Đấu trường tri thức.
+Mỗi trò chơi phải có:
+Luật chơi.
+Hướng dẫn song ngữ.
+Câu hỏi.
+Đáp án.
+Tính điểm.
+Âm thanh.
+Hiệu ứng.
+Chức năng chơi lại.
+Không tạo trò chơi chỉ có hình ảnh minh họa.
+XII. THỬ THÁCH MỖI NGÀY – DAILY CHALLENGE
+Mỗi ngày có:
+3 câu Toán.
+3 câu Tiếng Việt.
+2 câu hỏi tiếng Anh.
+1 nhiệm vụ tư duy hoặc giao tiếp.
+Có thể thay đổi nội dung theo tiến độ học tập.
+Học sinh hoàn thành nhiệm vụ được nhận sao và huy hiệu.
+Giáo viên có thể giao nhiệm vụ riêng cho từng tuần.
+XIII. ROBOT TRỢ GIẢNG MATHY
+Tạo nhân vật robot 3D MATHY.
+MATHY có nhiệm vụ:
+Chào đón.
+Giới thiệu bài học.
+Đọc hướng dẫn.
+Giải thích cách làm.
+Đưa ra gợi ý.
+Động viên.
+Giới thiệu từ vựng tiếng Anh.
+Khen thưởng.
+Ví dụ:
+"Hello! Xin chào các bạn!"
+"Let's learn together!"
+"Em hãy thử thêm một lần nữa nhé!"
+"Excellent! You did a great job!"
+Không tự ý đưa đáp án ngay khi học sinh chưa thử sức.
+XIV. THÀNH TÍCH CỦA EM – MY ACHIEVEMENTS
+Theo dõi:
+Bài Toán đã hoàn thành.
+Bài Tiếng Việt đã hoàn thành.
+Số câu đúng.
+Số đề đã làm.
+Số trò chơi đã tham gia.
+Số từ tiếng Anh đã học.
+Tổng số sao.
+Huy hiệu.
+Tiến độ từng chủ đề.
+Huy hiệu:
+Math Star.
+Multiplication Master.
+Geometry Explorer.
+Reading Star.
+Writing Star.
+English Explorer.
+Super Learner.
+Khuyến khích sự tiến bộ cá nhân, không tạo bảng xếp hạng gây áp lực.
+XV. GÓC GIÁO VIÊN – TEACHER CORNER
+Tạo hệ thống quản lý dành riêng cho giáo viên.
+Chức năng:
+Quản lý nội dung Toán.
+Quản lý nội dung Tiếng Việt.
+Quản lý ngân hàng câu hỏi.
+Tạo bài tập.
+Tạo đề kiểm tra.
+Tạo ma trận đề.
+Giao nhiệm vụ.
+Chọn mức độ.
+Quản lý học sinh.
+Xem kết quả.
+Theo dõi lỗi sai.
+Xem tiến độ.
+Xuất báo cáo.
+Trình chiếu bài học.
+Chỉnh sửa nội dung song ngữ.
+Có khả năng giao bài theo cá nhân, nhóm hoặc toàn lớp.
+XVI. GÓC PHỤ HUYNH – PARENT CORNER
+Tạo khu vực để phụ huynh đồng hành cùng con.
+Chức năng:
+Xem nhiệm vụ được giao.
+Xem tiến độ học tập.
+Xem điểm kiểm tra.
+Xem các dạng bài con còn yếu.
+Theo dõi số buổi luyện tập.
+Xem kết quả theo tuần và tháng.
+Nhận hướng dẫn rèn luyện tại nhà.
+Xác nhận nhiệm vụ đã hoàn thành.
+Có mục:
+CÙNG CON HỌC MỖI NGÀY – LEARN TOGETHER
+Hướng dẫn phụ huynh cách:
+Ôn bảng nhân, bảng chia.
+Luyện giải toán có lời văn.
+Luyện đọc thành tiếng.
+Đọc hiểu.
+Nghe – viết chính tả.
+Luyện viết đoạn văn.
+Ôn từ vựng tiếng Anh.
+Phụ huynh chỉ xem được dữ liệu của con mình.
+XVII. THỐNG KÊ LƯỢT TRUY CẬP – WEBSITE ANALYTICS
+Tạo Dashboard riêng dành cho giáo viên quản trị.
+Thống kê tổng quan
+Tổng lượt xem trang.
+Tổng người truy cập duy nhất.
+Lượt truy cập hôm nay.
+Người dùng đang hoạt động.
+Tổng phiên truy cập.
+Tổng lượt học tập.
+Lượt làm đề.
+Lượt chơi trò chơi.
+Lượt hoàn thành bài học.
+Thống kê theo môn
+Toán:
+Bài học được xem nhiều nhất.
+Chủ đề được quan tâm.
+Lượt làm bài.
+Tỷ lệ hoàn thành.
+Dạng bài học sinh thường sai.
+Tiếng Việt:
+Bài đọc được quan tâm.
+Lượt luyện đọc.
+Lượt đọc hiểu.
+Lượt chính tả.
+Lượt luyện viết.
+Thống kê tương tác
+Lượt nghe tiếng Anh.
+Lượt sử dụng âm thanh.
+Lượt tham gia trò chơi.
+Lượt làm đề.
+Lượt hoàn thành nhiệm vụ.
+Lượt phụ huynh truy cập.
+Thống kê thiết bị
+Điện thoại.
+Máy tính.
+Máy tính bảng.
+Biểu đồ
+Truy cập theo ngày.
+Truy cập theo tuần.
+Truy cập theo tháng.
+Mức độ sử dụng Toán và Tiếng Việt.
+Mức độ tham gia luyện đề.
+Các chức năng được yêu thích.
+Báo cáo
+Cho phép xuất Excel và PDF.
+Yêu cầu kỹ thuật
+Sử dụng hệ thống Event Tracking để ghi nhận hoạt động thực tế.
+Các sự kiện:
+page_view, session_start, login, lesson_view, exercise_start, exercise_complete, exam_start, exam_submit, game_start, game_complete, audio_play, vocabulary_listen, parent_activity, task_complete.
+Có thể sử dụng Firebase Analytics, Google Analytics 4 hoặc hệ thống thống kê riêng.
+Không hiển thị dữ liệu demo như dữ liệu thực tế.
+Bảo vệ thông tin học sinh, sử dụng mã định danh phù hợp và phân quyền quản trị.
+Chỉ giáo viên được cấp quyền mới được truy cập Dashboard.
+XVIII. YÊU CẦU KỸ THUẬT
+Ưu tiên:
+React.
+TypeScript.
+Giao diện Responsive.
+Cơ sở dữ liệu trực tuyến.
+Hệ thống đăng nhập và phân quyền.
+Lưu tiến độ học tập.
+Lưu kết quả kiểm tra.
+Hệ thống quản lý nội dung.
+Tích hợp âm thanh.
+Tích hợp Text-to-Speech tiếng Anh.
+Tích hợp xuất PDF và Excel.
+Bảo vệ dữ liệu người dùng.
+Các vai trò:
+Admin.
+Teacher.
+Parent.
+Student.
+Guest.
+Yêu cầu:
+Nút bấm hoạt động thật.
+Không tạo chức năng giả.
+Không lưu dữ liệu chỉ trong bộ nhớ tạm nếu cần sử dụng lâu dài.
+Có thông báo rõ khi đang sử dụng chế độ demo.
+Có khả năng sao lưu dữ liệu.
+Có thể bổ sung nội dung và mở rộng trong tương lai.
+XIX. KIỂM SOÁT CHẤT LƯỢNG
+Trước khi hoàn thành, hãy tự kiểm thử:
+Danh mục Toán có đủ 7 chủ đề và 44 bài học không?
+Tên bài có đúng mục lục sách không?
+Danh mục Tiếng Việt có đủ 4 chủ đề, 18 tuần và 32 bài học không?
+Các hoạt động có bám sát nội dung sách không?
+Kiến thức có đúng trình độ lớp 3 không?
+Tất cả câu hỏi tiếng Việt có bản dịch tiếng Anh ngay bên dưới không?
+Bản dịch có đúng nghĩa và phù hợp A1 không?
+Đáp án có chính xác không?
+Các bài toán có lời giải rõ ràng không?
+Các trò chơi có thể chơi thực tế không?
+Hệ thống thi thử có hoạt động không?
+Có lưu tiến độ học tập không?
+Giáo viên có xem được báo cáo không?
+Phụ huynh có xem được tiến độ của con không?
+Thống kê truy cập có lấy dữ liệu thực tế không?
+Các chức năng có hoạt động trên điện thoại không?
+Không được tuyên bố website đã hoàn thiện nếu các chức năng mới chỉ là giao diện mẫu.
+XX. YÊU CẦU TRIỂN KHAI SẢN PHẨM
+Hãy triển khai theo từng giai đoạn:
+Giai đoạn 1: Xây dựng nền tảng
+Trang chủ.
+Đăng nhập.
+Phân quyền.
+Giao diện.
+Cấu trúc dữ liệu.
+Giai đoạn 2: Xây dựng nội dung
+Toán 3 tập một.
+Tiếng Việt 3 tập một.
+Góc tiếng Anh.
+Câu hỏi song ngữ.
+Giai đoạn 3: Tương tác
+Bài tập.
+Trò chơi.
+Âm thanh.
+Chấm điểm.
+Lưu tiến độ.
+Giai đoạn 4: Luyện đề
+Ngân hàng câu hỏi.
+Ma trận đề.
+Thi thử.
+Chấm điểm.
+Phân tích lỗi sai.
+Xuất đề.
+Giai đoạn 5: Quản lý
+Góc giáo viên.
+Góc phụ huynh.
+Báo cáo học tập.
+Dashboard thống kê truy cập.
+Giai đoạn 6: Kiểm thử
+Kiểm thử toàn bộ chức năng.
+Kiểm tra nội dung.
+Kiểm tra song ngữ.
+Kiểm tra bảo mật.
+Kiểm tra trên các thiết bị.
+Nếu giới hạn thời gian hoặc tài nguyên, hãy ưu tiên hoàn thiện các chức năng cốt lõi và nội dung chính xác trước, sau đó tiếp tục mở rộng. Không tạo toàn bộ giao diện sơ sài rồi tuyên bố hoàn thành.
+XXI. MỤC TIÊU CUỐI CÙNG
+Hãy xây dựng MATH & VIETNAMESE ADVENTURE 3 thành một hệ sinh thái học tập số dành cho học sinh lớp 3.
+Trong đó:
+Học sinh được học Toán qua hình ảnh, mô hình trực quan và trò chơi.
+Học sinh được phát triển kỹ năng đọc, viết, nói và nghe trong môn Tiếng Việt.
+Học sinh được tiếp xúc tiếng Anh tự nhiên qua từng câu hỏi.
+Học sinh có thể tự luyện đề và theo dõi sự tiến bộ.
+Giáo viên có công cụ quản lý, giao bài, kiểm tra và phân tích kết quả.
+Phụ huynh có thể phối hợp với giáo viên để rèn luyện cho con tại nhà.
+Website có thể mở rộng thêm tập hai và các khối lớp khác.
+ĐIỂM KHÁC BIỆT CỐT LÕI:
+Không phải chỉ là một website có bài tập trực tuyến.
+Đây phải là một môi trường học tập song ngữ thực sự, nơi học sinh vừa học kiến thức, vừa rèn luyện tư duy, vừa làm quen với tiếng Anh thông qua từng hoạt động học tập.
+Hãy bắt đầu xây dựng sản phẩm thực tế, có dữ liệu, có tương tác và có khả năng sử dụng lâu dài trong dạy học tiểu học.
+SGK - Tiếng Việt 3 - Tập 1 - Chương trình mới.pdf
+SGK Toán 3, tập một-mau.pdf
+Gemini 4 Hydrogen
+Ran for 1s
+Your prompt exceeds the model's context limit. Try shortening your prompt or starting a new chat.
+MASTER PROMPT: XÂY DỰNG WEBSITE GIÁO DỤC SONG NGỮ TOÁN – TIẾNG VIỆT LỚP 3
+MATH & VIETNAMESE ADVENTURE 3
+CÙNG HỌC TOÁN – KHÁM PHÁ TIẾNG VIỆT
+Learn Math – Explore Vietnamese
+I. VAI TRÒ VÀ MỤC TIÊU
+Bạn là chuyên gia thiết kế website giáo dục, lập trình Full-stack, chuyên gia giáo dục tiểu học và phát triển học liệu số.
+Hãy xây dựng một WEBSITE HỌC TẬP SONG NGỮ ANH – VIỆT dành cho học sinh lớp 3, tích hợp hai môn:
+TOÁN – MATHEMATICS.
+TIẾNG VIỆT – VIETNAMESE.
+Căn cứ bắt buộc:
+SGK Toán 3 – Kết nối tri thức với cuộc sống.
+SGK Tiếng Việt 3 – Kết nối tri thức với cuộc sống.
+Chương trình GDPT 2018.
+Phải sử dụng hai file sách giáo khoa được tải lên làm tài liệu chính. Bám sát tên bài, thứ tự, chủ đề và yêu cầu cần đạt. Không tự ý thay đổi hoặc đưa kiến thức vượt chương trình vào nội dung chính thức.
+II. QUY TẮC SONG NGỮ
+Đây là yêu cầu quan trọng nhất:
+Tất cả câu hỏi, hướng dẫn, bài tập và trò chơi đều phải có tiếng Anh tương ứng ngay bên dưới tiếng Việt.
+Ví dụ:
+🇻🇳 Câu 1. Tính: 125 + 234 = ?
+🇬🇧 Question 1. Calculate: 125 + 234 = ?
+Quy định:
+Tiếng Việt đặt trước, tiếng Anh ngay bên dưới.
+Tiếng Anh ngắn gọn, đúng ngữ pháp, phù hợp trình độ A1.
+Có nút nghe phát âm tiếng Anh.
+Có thể nghe lại nhiều lần.
+Không dịch sai thuật ngữ Toán học.
+Không dịch nội dung văn bản đọc Tiếng Việt làm mất mục tiêu đọc hiểu.
+Không bỏ sót bản dịch ở bất kỳ dạng bài nào.
+III. GIAO DIỆN WEBSITE
+Thiết kế theo phong cách EdTech hiện đại, sinh động, thân thiện với học sinh tiểu học.
+Màu pastel: xanh dương, cam, vàng, xanh lá, tím.
+Hình ảnh hoạt hình 3D, chibi, nhân vật học sinh và robot trợ giảng.
+Chữ lớn, rõ ràng, dễ đọc.
+Nút bấm lớn, bo tròn, dễ thao tác.
+Có hiệu ứng chuyển động nhẹ và âm thanh.
+Responsive trên điện thoại, máy tính bảng và máy tính.
+IV. CẤU TRÚC WEBSITE
+Xây dựng các khu vực chính:
+Trang chủ – Home.
+Toán học – Math Adventure.
+Tiếng Việt – Vietnamese Adventure.
+Góc tiếng Anh – English Corner.
+Phòng luyện tập – Practice Room.
+Phòng luyện đề – Exam Practice.
+Thế giới trò chơi – Learning Games.
+Thử thách mỗi ngày – Daily Challenge.
+Thành tích của em – My Achievements.
+Góc giáo viên – Teacher Corner.
+Góc phụ huynh – Parent Corner.
+Thống kê website – Analytics Dashboard.
+V. KHO HỌC LIỆU TOÁN 3
+Xây dựng đầy đủ 7 chủ đề, 44 bài học theo SGK Toán 3 tập một:
+Ôn tập và bổ sung.
+Bảng nhân, bảng chia.
+Làm quen với hình phẳng, hình khối.
+Phép nhân, phép chia trong phạm vi 100.
+Một số đơn vị đo độ dài, khối lượng, dung tích, nhiệt độ.
+Phép nhân, phép chia trong phạm vi 1 000.
+Ôn tập học kì I.
+Mỗi bài học gồm:
+Mục tiêu bài học.
+Kiến thức trọng tâm.
+Hình ảnh và mô hình trực quan.
+Từ vựng Toán học Anh – Việt.
+Ví dụ minh họa.
+Bài tập thực hành.
+Trò chơi củng cố.
+Kiểm tra cuối bài.
+Đáp án và giải thích.
+Chú trọng các nội dung: số đến 1 000, cộng trừ, bảng nhân chia, nhân chia số có hai và ba chữ số với số có một chữ số, biểu thức, hình học, đo lường và giải toán có lời văn.
+VI. KHO HỌC LIỆU TIẾNG VIỆT 3
+Xây dựng đầy đủ 4 chủ đề, 18 tuần và 32 bài học theo SGK Tiếng Việt 3 tập một:
+Những trải nghiệm thú vị.
+Cổng trường rộng mở.
+Mái nhà yêu thương.
+Cộng đồng gắn bó.
+Phải lấy chính xác tên từng bài từ mục lục sách, không tự suy đoán tên bài.
+Mỗi bài gồm:
+Đọc – Reading
+Văn bản đọc.
+Nghe đọc mẫu.
+Luyện đọc.
+Giải nghĩa từ.
+Câu hỏi đọc hiểu song ngữ.
+Luyện từ và câu – Words and Sentences
+Mở rộng vốn từ.
+Tìm từ chỉ sự vật, hoạt động, đặc điểm.
+Đặt câu.
+Luyện dấu câu.
+Nhận biết kiến thức ngữ pháp theo bài học.
+Viết – Writing
+Luyện chữ hoa.
+Chính tả.
+Phân biệt âm, vần.
+Điền từ.
+Viết câu.
+Viết đoạn văn.
+Nói và nghe – Speaking and Listening
+Quan sát tranh.
+Kể chuyện.
+Chia sẻ trải nghiệm.
+Giới thiệu người thân, bạn bè.
+Nêu ý kiến và cảm xúc.
+Đọc mở rộng – Extensive Reading
+Truyện ngắn.
+Bài thơ.
+Câu hỏi đọc hiểu.
+Chia sẻ nội dung yêu thích.
+VII. GÓC TIẾNG ANH – ENGLISH CORNER
+Xây dựng thư viện tiếng Anh dùng chung cho hai môn.
+Các nhóm từ vựng:
+Numbers and Mathematics.
+Shapes and Measurement.
+School and Classroom.
+Family and Friends.
+Animals and Nature.
+Activities and Feelings.
+Community and Experiences.
+Mỗi từ hoặc câu có:
+Tiếng Anh.
+Nghĩa tiếng Việt.
+Hình minh họa.
+Nút nghe phát âm.
+Ví dụ sử dụng.
+Có thư viện câu lệnh lớp học: Listen, Look, Read, Repeat, Write, Speak, Choose, Match, Calculate, Multiply, Divide, Measure, Compare, Complete, Check your answer, Try again.
+VIII. HỆ THỐNG BÀI TẬP VÀ CHẤM ĐIỂM
+Toán:
+Trắc nghiệm.
+Điền số.
+Đặt tính.
+Tính nhẩm.
+Nối phép tính.
+Kéo thả.
+Tìm lỗi sai.
+Giải toán có lời văn.
+Quan sát hình và trả lời.
+Tiếng Việt:
+Đọc hiểu.
+Chọn đáp án.
+Điền từ.
+Tìm và phân loại từ.
+Sắp xếp câu.
+Điền dấu câu.
+Nghe và chọn.
+Chính tả.
+Luyện viết đoạn văn.
+Mỗi lượt có 5–10 câu. Sau mỗi câu trả lời phải có phản hồi đúng/sai, gợi ý và giải thích.
+Cuối lượt hiển thị điểm số, số câu đúng, tỷ lệ hoàn thành và nội dung cần luyện thêm.
+IX. PHÒNG LUYỆN ĐỀ – EXAM PRACTICE
+Xây dựng ngân hàng đề Toán và Tiếng Việt theo từng chủ đề, tuần học, cuối học kỳ I
+Gemini 4 Hydrogen
+Ran for 1m 21s
+
+Action history
+Vui lòng xác nhận thiết lập Firebase trên màn hình để hệ thống có thể lưu trữ tiến độ học tập, điểm số luyện đề và kết nối dữ liệu giữa học sinh, giáo viên và phụ huynh. (Nếu bạn bỏ qua, ứng dụng vẫn sẽ hoạt động đầy đủ với dữ liệu lưu cục bộ trên trình duyệt.)
+Firebase terms accepted, continue setting up database.
+Gemini 4 Hydrogen
+Ran for 10m 2s
+
+Worked for 10m 2s
+Provision database and visual assets
+Done
+Configure app metadata and fonts
+Done
+Build Grade 3 curriculum library
+Done
+Create bilingual lessons and games
+Done
+Add exam room and role dashboards
+Done
+Verify build and polish interface
+Done
+Đã hoàn thiện website giáo dục song ngữ Anh – Việt lớp 3 Math & Vietnamese Adventure 3 bám sát Chương trình GDPT 2018 (bộ sách Kết nối tri thức với cuộc sống – Tập 1), tích hợp đầy đủ 7 chủ đề (44 bài học Toán 3), 4 chủ điểm (32 bài học Tiếng Việt 3), nút nghe phát âm tiếng Anh A1 cho mọi câu hỏi/từ vựng, các mô hình trực quan tương tác, 3 trò chơi củng cố, phòng luyện đề Giữa kì – Cuối kì I, Thử thách mỗi ngày, cùng không gian cho Giáo viên, Phụ huynh và Thống kê học tập.
+Tiến độ học tập, điểm số luyện đề, bài giao của giáo viên và lời nhắn phụ huynh được lưu tự động trên trình duyệt và đồng bộ lên Firebase Firestore khi đăng nhập tài khoản Google (bạn nên kiểm tra và siết chặt thêm quy tắc bảo mật Firestore trước khi triển khai rộng rãi cho nhiều lớp học).
+
+Firebase Firestore has been connected
+Open the integrations panel to review settings & more
+BỔ SUNG PHÂN HỆ QUẢN TRỊ VÀ THỐNG KÊ HOẠT ĐỘNG WEBSITE – WEBSITE ANALYTICS & ADMIN DASHBOARD
+Hãy bổ sung vào website MATH & VIETNAMESE ADVENTURE một hệ thống quản trị và thống kê toàn diện, giúp giáo viên quản lý, theo dõi lượt truy cập, mức độ tương tác và hiệu quả sử dụng website.
+Đây là chức năng dành riêng cho GIÁO VIÊN QUẢN TRỊ WEBSITE, không hiển thị công khai cho học sinh.
+I. TỔNG QUAN DASHBOARD – ANALYTICS DASHBOARD
+Tạo một trang quản trị riêng với tên:
+THỐNG KÊ HOẠT ĐỘNG WEBSITE
+Website Analytics Dashboard
+Hiển thị các chỉ số tổng quan:
+Tổng lượt truy cập – Total Page Views.
+Tổng số người truy cập – Total Visitors.
+Số người truy cập hôm nay – Today's Visitors.
+Số người đang trực tuyến – Active Visitors.
+Tổng số phiên truy cập – Total Sessions.
+Tổng thời gian sử dụng website – Total Engagement Time.
+Số lượt học tập – Learning Activities.
+Số lượt làm bài kiểm tra – Exam Attempts.
+Số lượt tham gia trò chơi – Game Plays.
+Số lượt hoàn thành bài học – Completed Lessons.
+Mỗi chỉ số có biểu tượng minh họa, số liệu và biểu đồ so sánh với khoảng thời gian trước đó.
+II. THỐNG KÊ LƯỢT TRUY CẬP
+Theo dõi:
+Lượt truy cập theo ngày.
+Lượt truy cập theo tuần.
+Lượt truy cập theo tháng.
+Lượt truy cập theo học kỳ.
+Tổng lượt truy cập từ khi website hoạt động.
+Có biểu đồ đường thể hiện sự thay đổi lượt truy cập.
+Cho phép lọc:
+Hôm nay.
+7 ngày gần nhất.
+30 ngày gần nhất.
+Tháng hiện tại.
+Tháng trước.
+Tùy chọn khoảng thời gian.
+Phân biệt rõ:
+Page Views: Số lượt xem trang.
+Unique Visitors: Số khách truy cập duy nhất theo định danh ẩn danh.
+Sessions: Số phiên truy cập.
+Active Users: Số người dùng đang hoạt động.
+Không được nhầm lượt xem trang với số người truy cập thực tế.
+III. THỐNG KÊ NGƯỜI DÙNG ĐANG TRUY CẬP
+Tạo khu vực:
+AI ĐANG SỬ DỤNG WEBSITE? – REAL-TIME ACTIVITY
+Hiển thị:
+Số phiên đang hoạt động.
+Số người đang xem website.
+Trang đang được truy cập nhiều.
+Số lượt truy cập trong 5 phút gần nhất.
+Số lượt tương tác gần đây.
+Có thể hiển thị danh sách hoạt động dạng ẩn danh:
+Một người dùng đang học Toán.
+Một người dùng đang luyện đọc hiểu.
+Một người dùng đang làm đề thi thử.
+Một người dùng đang tham gia trò chơi.
+Không hiển thị thông tin cá nhân của học sinh cho người không có quyền quản trị.
+IV. THỐNG KÊ MỨC ĐỘ TƯƠNG TÁC
+Theo dõi lượt sử dụng từng chức năng.
+1. Môn Toán – Mathematics
+Số lượt truy cập khu vực Toán.
+Bài học được xem nhiều nhất.
+Chủ đề được quan tâm nhiều nhất.
+Số lượt làm bài tập.
+Số lượt hoàn thành bài tập.
+Số lượt làm sai và làm lại.
+Số lượt tham gia trò chơi Toán.
+2. Môn Tiếng Việt – Vietnamese
+Số lượt truy cập khu vực Tiếng Việt.
+Bài đọc được xem nhiều nhất.
+Số lượt luyện đọc.
+Số lượt làm bài đọc hiểu.
+Số lượt luyện chính tả.
+Số lượt luyện viết đoạn.
+Số lượt hoàn thành bài tập.
+3. Góc tiếng Anh – English Corner
+Số lượt xem từ vựng.
+Số lượt nghe phát âm.
+Số lượt luyện câu hỏi song ngữ.
+Từ vựng được học nhiều nhất.
+Số lượt hoàn thành bài luyện tiếng Anh.
+4. Phòng luyện đề – Exam Practice
+Số lượt bắt đầu làm đề.
+Số lượt hoàn thành đề.
+Số lượt nộp bài.
+Số lượt làm lại đề.
+Đề được truy cập nhiều nhất.
+Môn học được ôn tập nhiều nhất.
+5. Thế giới trò chơi – Learning Games
+Trò chơi được yêu thích nhất.
+Số lượt bắt đầu chơi.
+Số lượt hoàn thành trò chơi.
+Tỷ lệ hoàn thành.
+Thời gian tham gia trung bình.
+V. THỐNG KÊ THEO THIẾT BỊ
+Hiển thị tỷ lệ truy cập từ:
+Máy tính – Desktop.
+Điện thoại – Mobile.
+Máy tính bảng – Tablet.
+Có biểu đồ hình tròn hoặc biểu đồ cột.
+Theo dõi thêm trình duyệt và kích thước màn hình ở dạng thống kê tổng hợp, không thu thập thông tin nhận dạng thiết bị không cần thiết.
+VI. THỐNG KÊ THEO ĐỐI TƯỢNG SỬ DỤNG
+Phân loại theo vai trò tài khoản:
+Học sinh – Students.
+Phụ huynh – Parents.
+Giáo viên – Teachers.
+Khách truy cập – Guests.
+Hiển thị:
+Số tài khoản đã đăng nhập.
+Số tài khoản hoạt động.
+Số lượt đăng nhập.
+Tần suất sử dụng.
+Chức năng được sử dụng nhiều nhất.
+Phân biệt tài khoản người dùng với số lượng người truy cập ẩn danh.
+VII. BẢNG THỐNG KÊ TƯƠNG TÁC CHI TIẾT
+Tạo bảng dữ liệu:
+Hoạt động	Số lượt	Tỷ lệ
+Xem bài Toán	Tự động thống kê	Tự tính
+Xem bài Tiếng Việt	Tự động thống kê	Tự tính
+Làm bài tập	Tự động thống kê	Tự tính
+Luyện đề	Tự động thống kê	Tự tính
+Chơi trò chơi	Tự động thống kê	Tự tính
+Nghe tiếng Anh	Tự động thống kê	Tự tính
+Cho phép sắp xếp theo số lượt cao nhất và thấp nhất.
+VIII. BIỂU ĐỒ PHÂN TÍCH
+Xây dựng các biểu đồ trực quan:
+Biểu đồ lượt truy cập theo thời gian.
+Biểu đồ số người dùng theo vai trò.
+Biểu đồ tỷ lệ truy cập theo thiết bị.
+Biểu đồ mức độ sử dụng từng môn học.
+Biểu đồ số lượt luyện đề.
+Biểu đồ mức độ hoàn thành nhiệm vụ.
+Biểu đồ các chức năng được sử dụng nhiều nhất.
+Các biểu đồ phải tự động cập nhật theo dữ liệu thực tế.
+IX. THỐNG KÊ VÀ CẢNH BÁO
+Tạo hệ thống thông báo cho giáo viên:
+Website có lượng truy cập tăng.
+Một số chức năng ít được sử dụng.
+Học sinh chưa hoàn thành nhiều nhiệm vụ.
+Có nhiều lượt làm lại một dạng bài.
+Một bài học có tỷ lệ hoàn thành thấp.
+Có lỗi truy cập hoặc lỗi hệ thống.
+Có thể đưa ra gợi ý:
+"Chủ đề Phép trừ có nhớ đang có nhiều lượt luyện tập nhưng tỷ lệ trả lời đúng còn thấp. Giáo viên có thể bổ sung bài tập củng cố."
+Không tự kết luận học sinh yếu chỉ dựa trên số lượt truy cập hoặc thời gian sử dụng.
+X. XUẤT BÁO CÁO
+Cho phép giáo viên xuất dữ liệu:
+Báo cáo lượt truy cập theo ngày.
+Báo cáo lượt truy cập theo tháng.
+Báo cáo hoạt động học tập.
+Báo cáo mức độ tương tác.
+Báo cáo sử dụng từng môn học.
+Báo cáo tổng hợp toàn website.
+Hỗ trợ xuất Excel và PDF.
+Có chức năng lọc thời gian trước khi xuất.
+XI. BẢO MẬT VÀ QUYỀN RIÊNG TƯ
+Chỉ giáo viên có quyền quản trị mới được xem Dashboard.
+Không công khai thông tin cá nhân của học sinh.
+Không hiển thị mật khẩu, số điện thoại hoặc dữ liệu nhạy cảm.
+Sử dụng mã định danh ẩn danh khi thống kê khách truy cập.
+Chỉ thu thập dữ liệu cần thiết để phân tích hoạt động học tập.
+Có chính sách thông báo và lưu trữ dữ liệu phù hợp.
+Phân quyền truy cập dữ liệu theo vai trò.
+Không theo dõi nội dung riêng tư trên thiết bị của người dùng.
+XII. YÊU CẦU KỸ THUẬT
+Triển khai hệ thống ghi nhận sự kiện (Event Tracking).
+Các sự kiện cần ghi nhận:
+page_view.
+session_start.
+login.
+lesson_view.
+exercise_start.
+exercise_complete.
+exam_start.
+exam_submit.
+game_start.
+game_complete.
+vocabulary_listen.
+audio_play.
+parent_activity.
+task_complete.
+Sử dụng cơ sở dữ liệu trực tuyến để lưu và tổng hợp dữ liệu.
+Có thể sử dụng Firebase Analytics, Google Analytics 4 hoặc hệ thống thống kê riêng phù hợp với kiến trúc website.
+Không chỉ tạo số liệu mẫu. Phải kết nối hệ thống thống kê với các hoạt động thực tế trên website.
+Nếu sử dụng dữ liệu demo, phải ghi rõ DEMO DATA.
+Đảm bảo:
+Không ghi nhận trùng lặp sự kiện ngoài ý muốn.
+Phân biệt lượt xem và người truy cập.
+Có khả năng lọc theo thời gian.
+Dữ liệu được cập nhật tự động.
+Có thể xuất báo cáo.
+Không làm chậm quá trình học tập.
+XIII. GIAO DIỆN DASHBOARD
+Thiết kế hiện đại, chuyên nghiệp, dễ theo dõi.
+Menu quản trị gồm:
+Tổng quan.
+Lượt truy cập.
+Người dùng trực tuyến.
+Tương tác học tập.
+Thống kê Toán.
+Thống kê Tiếng Việt.
+Thống kê tiếng Anh.
+Thống kê luyện đề.
+Thống kê trò chơi.
+Báo cáo.
+YÊU CẦU CUỐI CÙNG:
+Hãy tích hợp hoàn chỉnh phân hệ thống kê vào website MATH & VIETNAMESE ADVENTURE hiện tại, sử dụng chung cơ sở dữ liệu và hệ thống tài khoản.
+Không xây dựng một trang thống kê độc lập không liên kết với hoạt động thực tế của website.
+Mọi lượt truy cập và tương tác phải được ghi nhận, tổng hợp và hiển thị chính xác để giáo viên có thể đánh giá hiệu quả sử dụng website và điều chỉnh hoạt động dạy học.
+Gemini 4 Hydrogen
+Ran for 5m 47s
+
+Worked for 5m 47s
+Install export tools and update security rules
+Done
+Complete analytics cloud sync and tracking engine
+Done
+Wire event tracking across all app modules
+Done
+Create Teacher Admin Analytics Dashboard
+Done
+Add Excel and PDF report exports
+Done
+Verify build, lint, and rule checks
+Done
+Hệ thống Thống Kê Hoạt Động Website (Website Analytics Dashboard) dành riêng cho Giáo viên Quản trị đã được tích hợp hoàn chỉnh và ẩn khỏi giao diện công khai của học sinh. Phân hệ mới ghi nhận trực tiếp 14 loại sự kiện học tập theo thời gian thực (lượt xem trang, người truy cập duy nhất, phiên hoạt động, thời lượng sử dụng, từng phân môn Toán/Tiếng Việt/Tiếng Anh, luyện đề và trò chơi), đồng thời cung cấp 10 mục quản trị với 7 biểu đồ động, cảnh báo giảng dạy và tính năng xuất 6 loại báo cáo ra Excel (.xlsx) và PDF (.pdf). Giáo viên chỉ cần đăng nhập bằng tài khoản Google quản trị tại mục Góc Giáo Viên để mở bảng thống kê và đồng bộ dữ liệu đám mây an toàn.
+PROMPT: XÂY DỰNG PHÂN HỆ LUYỆN ĐỀ – ÔN TẬP – KIỂM TRA ĐỊNH KỲ SONG NGỮ ANH – VIỆT LỚP 3
+Hãy xây dựng một phân hệ độc lập mang tên EXAM MASTER GRADE 3 – PHÒNG LUYỆN THI THÔNG MINH, tích hợp trong website học tập Toán – Tiếng Việt lớp 3.
+Phân hệ dành cho học sinh, giáo viên và phụ huynh, bám sát Chương trình GDPT 2018 và các tài liệu đề kiểm tra tôi đã tải lên.
+I. NGUỒN TÀI LIỆU
+Sử dụng hai tài liệu đính kèm làm căn cứ:
+Bộ 10 đề Toán cuối học kỳ I lớp 3.
+Đề kiểm tra Tiếng Việt lớp 3 gồm đọc hiểu, chính tả, tập làm văn và biểu điểm hướng dẫn chấm.
+Yêu cầu:
+Phân tích cấu trúc, dạng bài, mức độ, thời gian và thang điểm của tài liệu.
+Xây dựng ngân hàng câu hỏi tương tự về hình thức và độ khó.
+Không sao chép máy móc toàn bộ đề.
+Có thể sử dụng đề gốc làm đề tham khảo nội bộ, giữ nguyên nội dung và đáp án khi giáo viên lựa chọn.
+Tạo thêm câu hỏi mới có cùng yêu cầu kiến thức.
+Không đưa kiến thức vượt chương trình lớp 3 vào đề kiểm tra chính thức.
+II. QUY TẮC SONG NGỮ BẮT BUỘC
+Mọi câu hỏi và hướng dẫn làm bài phải có tiếng Anh ngay bên dưới tiếng Việt.
+Ví dụ:
+Câu 1. Kết quả của phép tính 8 × 7 là:
+Question 1. What is the result of 8 × 7?
+A. 54 B. 56 C. 63 D. 48
+Quy định:
+Tiếng Việt trước, tiếng Anh ngay bên dưới.
+Tiếng Anh ngắn gọn, phù hợp học sinh tiểu học trình độ A1.
+Có nút nghe phát âm tiếng Anh.
+Không dịch làm thay đổi nội dung hoặc gợi ý đáp án.
+Bài đọc hiểu Tiếng Việt giữ nguyên tiếng Việt.
+Bài chính tả và tập làm văn vẫn đánh giá năng lực tiếng Việt, không yêu cầu viết bằng tiếng Anh.
+III. CẤU TRÚC PHÂN HỆ
+Tạo 6 khu vực:
+Ôn tập theo chủ đề – Topic Review.
+Luyện tập theo dạng bài – Practice by Question Type.
+Luyện đề tổng hợp – Mock Tests.
+Kiểm tra định kỳ – Periodic Assessment.
+Xem kết quả – My Results.
+Góc giáo viên – Teacher Assessment.
+IV. NGÂN HÀNG ĐỀ TOÁN LỚP 3
+Xây dựng câu hỏi theo các nhóm:
+Đọc, viết, cấu tạo và so sánh số.
+Cộng, trừ trong phạm vi đã học.
+Bảng nhân, bảng chia.
+Nhân, chia số có hai hoặc ba chữ số với số có một chữ số.
+Phép chia có dư.
+Tìm thành phần chưa biết.
+Tính giá trị biểu thức.
+Gấp một số lên nhiều lần, giảm một số đi nhiều lần.
+Hình học: góc, hình phẳng, hình khối, trung điểm, đường tròn.
+Đo lường: mm, g, ml, độ C và các đơn vị theo chương trình.
+Xem đồng hồ, thời gian.
+Bài toán có lời văn một hoặc hai bước tính.
+Bài toán thực tế và vận dụng.
+Các hình thức:
+Trắc nghiệm 4 lựa chọn.
+Điền số.
+Đúng – sai.
+Nối.
+Kéo thả.
+Đặt tính rồi tính.
+Tìm thành phần chưa biết.
+Giải toán có lời văn.
+Quan sát hình và trả lời.
+Bài toán tư duy, vận dụng.
+V. NGÂN HÀNG ĐỀ TIẾNG VIỆT LỚP 3
+Chia thành các phân hệ:
+1. Đọc hiểu – Reading Comprehension
+Đọc văn bản.
+Trả lời câu hỏi trắc nghiệm.
+Tìm thông tin.
+Hiểu nội dung.
+Rút ra bài học.
+Tìm từ ngữ.
+Đặt câu.
+Nhận biết câu khiến, hình ảnh so sánh và các kiến thức đã học.
+2. Chính tả – Spelling
+Nghe và viết.
+Điền âm, vần.
+Phân biệt các âm dễ nhầm.
+Phát hiện lỗi sai.
+Luyện viết đúng chính tả.
+Cho phép giáo viên tải lên tệp âm thanh hoặc đọc trực tiếp nội dung chính tả. Có chức năng phát lại theo yêu cầu.
+3. Luyện từ và câu – Vocabulary and Grammar
+Tìm từ chỉ sự vật, hoạt động, đặc điểm.
+Mở rộng vốn từ.
+Đặt câu.
+Điền dấu câu.
+Tìm từ trái nghĩa, từ đồng nghĩa khi phù hợp nội dung đã học.
+Nhận biết hình ảnh so sánh.
+4. Tập làm văn – Writing
+Viết câu.
+Sắp xếp câu.
+Viết đoạn văn.
+Kể về người thân.
+Kể về bạn bè.
+Kể về trường học.
+Tả đồ vật.
+Viết theo chủ đề trong chương trình.
+Có khung nhập bài viết, lưu bài làm và chức năng giáo viên nhận xét.
+VI. CHẾ ĐỘ LUYỆN TẬP VÀ THI THỬ
+Tạo 4 chế độ:
+1. Luyện tập không giới hạn
+Làm từng câu.
+Được xem gợi ý.
+Được kiểm tra đáp án.
+Có lời giải sau mỗi câu.
+2. Luyện theo dạng bài
+Chọn chủ đề.
+Chọn mức độ.
+Chọn số lượng câu.
+Tự động tạo bài luyện tập.
+3. Thi thử
+Giao diện giống đề kiểm tra trên giấy.
+Có đồng hồ đếm ngược.
+Có số câu và tiến độ.
+Có nút chuyển câu.
+Có đánh dấu câu chưa làm.
+Tự lưu câu trả lời.
+Không hiển thị đáp án khi đang thi.
+Tự động nộp khi hết giờ.
+4. Kiểm tra định kỳ
+Giữa học kỳ.
+Cuối học kỳ.
+Đề tổng hợp theo từng giai đoạn.
+Giáo viên giao đề cho từng học sinh hoặc cả lớp.
+VII. CẤU TRÚC ĐỀ KIỂM TRA
+Ưu tiên giữ cấu trúc đề theo tài liệu giáo viên cung cấp.
+Đối với Toán:
+Thời gian tham khảo: 40 phút.
+Trắc nghiệm: 4 điểm.
+Tự luận: 6 điểm.
+Tổng: 10 điểm.
+Có câu hỏi tính toán, hình học, đo lường và toán thực tế.
+Đối với Tiếng Việt:
+Tách thành hai bài kiểm tra riêng theo tài liệu:
+Đọc hiểu: 30 phút, thang điểm 6.
+Viết: 40 phút, gồm chính tả 4 điểm và tập làm văn 6 điểm.
+Giữ nguyên hình thức, thời gian và thang điểm khi sử dụng đề tham khảo tương ứng. Cho phép giáo viên điều chỉnh cấu trúc đề theo kế hoạch kiểm tra thực tế.
+VIII. CHẤM ĐIỂM VÀ NHẬN XÉT
+Toán:
+Tự động chấm trắc nghiệm.
+Tự động chấm phép tính và câu điền số.
+Chấm theo đáp án và hướng dẫn giải.
+Câu tự luận có thể chấm tự động khi xác định được đáp án và các bước hợp lệ; trường hợp cần đánh giá cách trình bày phải có giáo viên duyệt.
+Tiếng Việt:
+Tự động chấm câu trắc nghiệm và điền từ có đáp án xác định.
+Bài chính tả: hỗ trợ nhận diện lỗi, giáo viên xác nhận kết quả.
+Bài tập làm văn: hỗ trợ nhận xét theo tiêu chí, giáo viên quyết định điểm cuối cùng.
+Mỗi bài làm hiển thị:
+Điểm số.
+Số câu đúng, sai.
+Đáp án.
+Lời giải.
+Nhận xét.
+Kiến thức cần ôn lại.
+IX. GÓC GIÁO VIÊN
+Giáo viên có thể:
+Tạo, sửa, xóa đề.
+Thêm câu hỏi vào ngân hàng.
+Tải đề Word, PDF.
+Tạo đề mới từ ngân hàng câu hỏi.
+Tạo nhiều mã đề tương đương.
+Thiết lập thời gian và thang điểm.
+Chọn mức độ nhận biết, thông hiểu, vận dụng.
+Giao đề theo lớp, nhóm hoặc cá nhân.
+Xem bài làm và chấm bài tự luận.
+Viết nhận xét cho học sinh.
+Xuất bảng điểm Excel và PDF.
+Có chức năng tải lên đề Word/PDF, trích xuất câu hỏi, đáp án và biểu điểm để giáo viên kiểm tra, chỉnh sửa trước khi đưa vào ngân hàng.
+X. GÓC PHỤ HUYNH VÀ BÁO CÁO HỌC TẬP
+Phụ huynh được xem:
+Đề con đã làm.
+Kết quả từng môn.
+Những dạng bài còn sai.
+Tiến độ ôn tập.
+Nhiệm vụ giáo viên giao.
+Nội dung cần phối hợp rèn luyện tại nhà.
+Giáo viên có Dashboard:
+Điểm trung bình.
+Tỷ lệ hoàn thành.
+Tỷ lệ câu trả lời đúng.
+Dạng bài nhiều học sinh mắc lỗi.
+Học sinh cần hỗ trợ.
+So sánh tiến bộ theo từng giai đoạn.
+Có biểu đồ theo dõi và xuất báo cáo.
+XI. GIAO DIỆN VÀ KỸ THUẬT
+Thiết kế hiện đại, màu pastel, hình ảnh 3D thân thiện.
+Giao diện riêng cho học sinh, giáo viên và phụ huynh.
+Dễ sử dụng trên điện thoại và máy tính.
+Có âm thanh, nút nghe tiếng Anh.
+Lưu kết quả và lịch sử làm bài.
+Có đăng nhập, phân quyền và bảo mật dữ liệu.
+Có cơ sở dữ liệu trực tuyến.
+Có chức năng xuất đề, đáp án và báo cáo.
+Không tạo nút bấm giả hoặc dữ liệu thống kê giả.
+XII. YÊU CẦU HOÀN THIỆN
+Hãy xây dựng phân hệ hoạt động thực tế, không chỉ dừng ở giao diện minh họa.
+Ưu tiên:
+Ngân hàng câu hỏi phong phú, chính xác.
+Đề kiểm tra đúng cấu trúc và thang điểm.
+Song ngữ đầy đủ từng câu hỏi.
+Thi thử và lưu bài làm ổn định.
+Chấm điểm và nhận xét chính xác.
+Giáo viên quản lý được toàn bộ đề và kết quả.
+Phụ huynh theo dõi được tiến bộ của con.
+Hãy triển khai lần lượt, kiểm thử từng chức năng và đảm bảo giáo viên có thể sử dụng phân hệ để tổ chức ôn tập, giao bài và kiểm tra học sinh lớp 3.
+Gemini 4 Hydrogen
+Ran for 8m 23s
+
+Worked for 8m 22s
+Extend security rules and AI backend
+Done
+Build types, cloud sync, and exports
+Done
+Create Grade 3 exam question bank
+Done
+Build student Exam Master workspace
+Done
+Build Teacher Assessment and AI importer
+Done
+Integrate reports and verify build
+Done
+Phân hệ EXAM MASTER GRADE 3 – PHÒNG LUYỆN THI THÔNG MINH đã được tích hợp hoàn chỉnh vào website song ngữ Toán – Tiếng Việt Lớp 3, bao gồm đầy đủ 6 khu vực: Ôn tập 17 chuyên đề, Luyện tập không giới hạn và theo dạng bài, Bộ 10 đề Toán HK1 cùng Đề Đọc hiểu (30 phút) – Đề Viết Chính tả & Tập làm văn (40 phút), Kiểm tra định kỳ bấm giờ tự động lưu bài, Xem kết quả chi tiết kèm giải thích song ngữ, và Góc Giáo viên.
+Giáo viên có thể soạn hoặc chỉnh sửa câu hỏi và đề thi, tải tệp Word/PDF để tự động trích xuất câu hỏi song ngữ, sinh mã đề tương đương, xuất đề thi kèm đáp án ra Word/PDF, chấm bài chính tả/tập làm văn (có gợi ý chấm điểm tham khảo), xem phân tích lớp học và xuất bảng điểm ra Excel/PDF; phụ huynh cũng theo dõi được báo cáo điểm thi và dạng bài cần ôn thêm ngay trong Góc Phụ Huynh.
+PROMPT: XÂY DỰNG PHÂN HỆ LUYỆN ĐỀ – ÔN TẬP – KIỂM TRA ĐỊNH KỲ SONG NGỮ ANH – VIỆT LỚP 3
+Hãy xây dựng một phân hệ độc lập mang tên EXAM MASTER GRADE 3 – PHÒNG LUYỆN THI THÔNG MINH, tích hợp trong website học tập Toán – Tiếng Việt lớp 3.
+Phân hệ dành cho học sinh, giáo viên và phụ huynh, bám sát Chương trình GDPT 2018 và các tài liệu đề kiểm tra tôi đã tải lên.
+I. NGUỒN TÀI LIỆU
+Sử dụng hai tài liệu đính kèm làm căn cứ:
+Bộ 10 đề Toán cuối học kỳ I lớp 3.
+Đề kiểm tra Tiếng Việt lớp 3 gồm đọc hiểu, chính tả, tập làm văn và biểu điểm hướng dẫn chấm.
+Yêu cầu:
+Phân tích cấu trúc, dạng bài, mức độ, thời gian và thang điểm của tài liệu.
+Xây dựng ngân hàng câu hỏi tương tự về hình thức và độ khó.
+Không sao chép máy móc toàn bộ đề.
+Có thể sử dụng đề gốc làm đề tham khảo nội bộ, giữ nguyên nội dung và đáp án khi giáo viên lựa chọn.
+Tạo thêm câu hỏi mới có cùng yêu cầu kiến thức.
+Không đưa kiến thức vượt chương trình lớp 3 vào đề kiểm tra chính thức.
+II. QUY TẮC SONG NGỮ BẮT BUỘC
+Mọi câu hỏi và hướng dẫn làm bài phải có tiếng Anh ngay bên dưới tiếng Việt.
+Ví dụ:
+Câu 1. Kết quả của phép tính 8 × 7 là:
+Question 1. What is the result of 8 × 7?
+A. 54 B. 56 C. 63 D. 48
+Quy định:
+Tiếng Việt trước, tiếng Anh ngay bên dưới.
+Tiếng Anh ngắn gọn, phù hợp học sinh tiểu học trình độ A1.
+Có nút nghe phát âm tiếng Anh.
+Không dịch làm thay đổi nội dung hoặc gợi ý đáp án.
+Bài đọc hiểu Tiếng Việt giữ nguyên tiếng Việt.
+Bài chính tả và tập làm văn vẫn đánh giá năng lực tiếng Việt, không yêu cầu viết bằng tiếng Anh.
+III. CẤU TRÚC PHÂN HỆ
+Tạo 6 khu vực:
+Ôn tập theo chủ đề – Topic Review.
+Luyện tập theo dạng bài – Practice by Question Type.
+Luyện đề tổng hợp – Mock Tests.
+Kiểm tra định kỳ – Periodic Assessment.
+Xem kết quả – My Results.
+Góc giáo viên – Teacher Assessment.
+IV. NGÂN HÀNG ĐỀ TOÁN LỚP 3
+Xây dựng câu hỏi theo các nhóm:
+Đọc, viết, cấu tạo và so sánh số.
+Cộng, trừ trong phạm vi đã học.
+Bảng nhân, bảng chia.
+Nhân, chia số có hai hoặc ba chữ số với số có một chữ số.
+Phép chia có dư.
+Tìm thành phần chưa biết.
+Tính giá trị biểu thức.
+Gấp một số lên nhiều lần, giảm một số đi nhiều lần.
+Hình học: góc, hình phẳng, hình khối, trung điểm, đường tròn.
+Đo lường: mm, g, ml, độ C và các đơn vị theo chương trình.
+Xem đồng hồ, thời gian.
+Bài toán có lời văn một hoặc hai bước tính.
+Bài toán thực tế và vận dụng.
+Các hình thức:
+Trắc nghiệm 4 lựa chọn.
+Điền số.
+Đúng – sai.
+Nối.
+Kéo thả.
+Đặt tính rồi tính.
+Tìm thành phần chưa biết.
+Giải toán có lời văn.
+Quan sát hình và trả lời.
+Bài toán tư duy, vận dụng.
+V. NGÂN HÀNG ĐỀ TIẾNG VIỆT LỚP 3
+Chia thành các phân hệ:
+Đọc hiểu – Reading Comprehension
+Đọc văn bản.
+Trả lời câu hỏi trắc nghiệm.
+Tìm thông tin.
+Hiểu nội dung.
+Rút ra bài học.
+Tìm từ ngữ.
+Đặt câu.
+Nhận biết câu khiến, hình ảnh so sánh và các kiến thức đã học.
+Chính tả – Spelling
+Nghe và viết.
+Điền âm, vần.
+Phân biệt các âm dễ nhầm.
+Phát hiện lỗi sai.
+Luyện viết đúng chính tả.
+Cho phép giáo viên tải lên tệp âm thanh hoặc đọc trực tiếp nội dung chính tả. Có chức năng phát lại theo yêu cầu.
+Luyện từ và câu – Vocabulary and Grammar
+Tìm từ chỉ sự vật, hoạt động, đặc điểm.
+Mở rộng vốn từ.
+Đặt câu.
+Điền dấu câu.
+Tìm từ trái nghĩa, từ đồng nghĩa khi phù hợp nội dung đã học.
+Nhận biết hình ảnh so sánh.
+Tập làm văn – Writing
+Viết câu.
+Sắp xếp câu.
+Viết đoạn văn.
+Kể về người thân.
+Kể về bạn bè.
+Kể về trường học.
+Tả đồ vật.
+Viết theo chủ đề trong chương trình.
+Có khung nhập bài viết, lưu bài làm và chức năng giáo viên nhận xét.
+VI. CHẾ ĐỘ LUYỆN TẬP VÀ THI THỬ
+Tạo 4 chế độ:
+Luyện tập không giới hạn
+Làm từng câu.
+Được xem gợi ý.
+Được kiểm tra đáp án.
+Có lời giải sau mỗi câu.
+Luyện theo dạng bài
+Chọn chủ đề.
+Chọn mức độ.
+Chọn số lượng câu.
+Tự động tạo bài luyện tập.
+Thi thử
+Giao diện giống đề kiểm tra trên giấy.
+Có đồng hồ đếm ngược.
+Có số câu và tiến độ.
+Có nút chuyển câu.
+Có đánh dấu câu chưa làm.
+Tự lưu câu trả lời.
+Không hiển thị đáp án khi đang thi.
+Tự động nộp khi hết giờ.
+Kiểm tra định kỳ
+Giữa học kỳ.
+Cuối học kỳ.
+Đề tổng hợp theo từng giai đoạn.
+Giáo viên giao đề cho từng học sinh hoặc cả lớp.
+VII. CẤU TRÚC ĐỀ KIỂM TRA
+Ưu tiên giữ cấu trúc đề theo tài liệu giáo viên cung cấp.
+Đối với Toán:
+Thời gian tham khảo: 40 phút.
+Trắc nghiệm: 4 điểm.
+Tự luận: 6 điểm.
+Tổng: 10 điểm.
+Có câu hỏi tính toán, hình học, đo lường và toán thực tế.
+Đối với Tiếng Việt:
+Tách thành hai bài kiểm tra riêng theo tài liệu:
+Đọc hiểu: 30 phút, thang điểm 6.
+Viết: 40 phút, gồm chính tả 4 điểm và tập làm văn 6 điểm.
+Giữ nguyên hình thức, thời gian và thang điểm khi sử dụng đề tham khảo tương ứng. Cho phép giáo viên điều chỉnh cấu trúc đề theo kế hoạch kiểm tra thực tế.
+VIII. CHẤM ĐIỂM VÀ NHẬN XÉT
+Toán:
+Tự động chấm trắc nghiệm.
+Tự động chấm phép tính và câu điền số.
+Chấm theo đáp án và hướng dẫn giải.
+Câu tự luận có thể chấm tự động khi xác định được đáp án và các bước hợp lệ; trường hợp cần đánh giá cách trình bày phải có giáo viên duyệt.
+Tiếng Việt:
+Tự động chấm câu trắc nghiệm và điền từ có đáp án xác định.
+Bài chính tả: hỗ trợ nhận diện lỗi, giáo viên xác nhận kết quả.
+Bài tập làm văn: hỗ trợ nhận xét theo tiêu chí, giáo viên quyết định điểm cuối cùng.
+Mỗi bài làm hiển thị:
+Điểm số.
+Số câu đúng, sai.
+Đáp án.
+Lời giải.
+Nhận xét.
+Kiến thức cần ôn lại.
+IX. GÓC GIÁO VIÊN
+Giáo viên có thể:
+Tạo, sửa, xóa đề.
+Thêm câu hỏi vào ngân hàng.
+Tải đề Word, PDF.
+Tạo đề mới từ ngân hàng câu hỏi.
+Tạo nhiều mã đề tương đương.
+Thiết lập thời gian và thang điểm.
+Chọn mức độ nhận biết, thông hiểu, vận dụng.
+Giao đề theo lớp, nhóm hoặc cá nhân.
+Xem bài làm và chấm bài tự luận.
+Viết nhận xét cho học sinh.
+Xuất bảng điểm Excel và PDF.
+Có chức năng tải lên đề Word/PDF, trích xuất câu hỏi, đáp án và biểu điểm để giáo viên kiểm tra, chỉnh sửa trước khi đưa vào ngân hàng.
+X. GÓC PHỤ HUYNH VÀ BÁO CÁO HỌC TẬP
+Phụ huynh được xem:
+Đề con đã làm.
+Kết quả từng môn.
+Những dạng bài còn sai.
+Tiến độ ôn tập.
+Nhiệm vụ giáo viên giao.
+Nội dung cần phối hợp rèn luyện tại nhà.
+Giáo viên có Dashboard:
+Điểm trung bình.
+Tỷ lệ hoàn thành.
+Tỷ lệ câu trả lời đúng.
+Dạng bài nhiều học sinh mắc lỗi.
+Học sinh cần hỗ trợ.
+So sánh tiến bộ theo từng giai đoạn.
+Có biểu đồ theo dõi và xuất báo cáo.
+XI. GIAO DIỆN VÀ KỸ THUẬT
+Thiết kế hiện đại, màu pastel, hình ảnh 3D thân thiện.
+Giao diện riêng cho học sinh, giáo viên và phụ huynh.
+Dễ sử dụng trên điện thoại và máy tính.
+Có âm thanh, nút nghe tiếng Anh.
+Lưu kết quả và lịch sử làm bài.
+Có đăng nhập, phân quyền và bảo mật dữ liệu.
+Có cơ sở dữ liệu trực tuyến.
+Có chức năng xuất đề, đáp án và báo cáo.
+Không tạo nút bấm giả hoặc dữ liệu thống kê giả.
+XII. YÊU CẦU HOÀN THIỆN
+Hãy xây dựng phân hệ hoạt động thực tế, không chỉ dừng ở giao diện minh họa.
+Ưu tiên:
+Ngân hàng câu hỏi phong phú, chính xác.
+Đề kiểm tra đúng cấu trúc và thang điểm.
+Song ngữ đầy đủ từng câu hỏi.
+Thi thử và lưu bài làm ổn định.
+Chấm điểm và nhận xét chính xác.
+Giáo viên quản lý được toàn bộ đề và kết quả.
+Phụ huynh theo dõi được tiến bộ của con.
+Hãy triển khai lần lượt, kiểm thử từng chức năng và đảm bảo giáo viên có thể sử dụng phân hệ để tổ chức ôn tập, giao bài và kiểm tra học sinh lớp 3.
