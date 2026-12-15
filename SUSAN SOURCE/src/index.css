@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'Nunito', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #F4F9FC;
+    color: #10243E;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes robo-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes robo-happy-bounce {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  40% {
+    transform: translateY(-12px) scale(1.02);
+  }
+  70% {
+    transform: translateY(-3px) scale(0.99);
+  }
+}
+
+@keyframes robo-wave-arm {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-14deg);
+  }
+}
+
+@keyframes robo-antenna {
+  0%, 100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes robo-confetti-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0.95;
+  }
+  50% {
+    transform: translateY(-9px) rotate(12deg);
+    opacity: 1;
+  }
+}
+
+@keyframes robo-think-dot {
+  0%, 80%, 100% {
+    opacity: 0.3;
+    transform: scale(0.85);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+.animate-robo-float {
+  animation: robo-float 3.4s ease-in-out infinite;
+}
+
+.animate-robo-happy {
+  animation: robo-happy-bounce 0.95s ease-in-out infinite;
+}
+
+.animate-robo-wave {
+  animation: robo-wave-arm 2.2s ease-in-out infinite;
+  transform-origin: 186px 176px;
+}
+
+.animate-robo-antenna {
+  animation: robo-antenna 2.8s ease-in-out infinite;
+  transform-origin: 130px 44px;
+}
+
+.animate-robo-confetti {
+  animation: robo-confetti-float 1.6s ease-in-out infinite;
+}
+
+.animate-think-1 {
+  animation: robo-think-dot 1.2s ease-in-out infinite;
+}
+.animate-think-2 {
+  animation: robo-think-dot 1.2s ease-in-out 0.2s infinite;
+}
+.animate-think-3 {
+  animation: robo-think-dot 1.2s ease-in-out 0.4s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-robo-float,
+  .animate-robo-happy,
+  .animate-robo-wave,
+  .animate-robo-antenna,
+  .animate-robo-confetti,
+  .animate-think-1,
+  .animate-think-2,
+  .animate-think-3 {
+    animation: none;
+  }
+}
