@@ -1,0 +1,6 @@
+{
+  "name": "ROBO – AI BUDDY",
+  "description": "Gia sư AI giao tiếp giọng nói thời gian thực dành cho học sinh tiểu học lớp 2 và lớp 3 (Toán, Tiếng Việt, Tiếng Anh).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
